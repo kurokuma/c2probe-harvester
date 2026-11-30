@@ -6,6 +6,8 @@
 
 C2 の `IP ポート` を並べれば、解析可能な PE が出てくるまでを一発で行います。
 
+[probes](https://github.com/kurokuma/c2probe/tree/main/probes)を配置
+
 ```bash
 # 1. 導入
 python3 -m venv .venv && . .venv/bin/activate
